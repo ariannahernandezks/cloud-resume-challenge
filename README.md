@@ -54,14 +54,6 @@ The Terraform configuration uses a local AWS CLI profile named `cloud-resume-tes
 
 The public repository doesn't include Terraform state, saved plans, or AWS credentials. Website updates are currently deployed manually to S3, followed by a CloudFront cache invalidation.
 
-## What's next?
-
-- [ ] Set up **GitHub Actions** to deploy website updates automatically, using AWS OIDC rather than stored access keys.
-- [ ] Add automated checks and tests.
-- [ ] Document the architecture and deployment steps in more detail.
-- [ ] Explore a custom domain and certificate.
-- [ ] Improve monitoring and cost visibility.
-
 ## More of my AWS learning
 
 I've also completed guided hands-on labs through **NextWork**, covering VPC networking, IAM security, S3 website hosting, and AWS account setup. You can [explore those projects here](https://nextwork.ai/portfolio/eager_cyan_zesty_kea?s=2puz7nuk).
